@@ -28,7 +28,7 @@ Die gesamte Reise ist als tiefe Transformation durch die 7 Chakren und 7 neue Le
 * **Meister-Meditation:** Die tiefe transformative Praxis „Erwache zu dir selbst“ zur Beruhigung des Geistes, zum Lösen von Emotionen und zur Verankerung im Schöpfer-Zustand.
 * **Unberührte Natur & Ausflüge:** Entdeckungsreisen in die unberührte Natur und zu historischen Orten, wo dein Körper und deine Faszien wieder frei atmen und neue Kraft schöpfen können.
 * **Termine:** Juni / September
-* **Ort:** Peloponnes, Griechenland (Boutique Hotel White Donkey)
+* **Ort:** Peloponnes, Griechenland
 
 ---
 

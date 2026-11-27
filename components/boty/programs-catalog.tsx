@@ -79,8 +79,8 @@ export function ProgramsCatalog() {
             </p>
             <p>
               {lang === "sk"
-                ? "Každý z nasledujúcich programov je navrhnutý ako jemný, no nesmierne účinný kľúč – pomáha tvojmu systému odložiť roky nosenú záťaž, aktivovať piezoelektrický prúd v tkanivách a navrátiť ťa do tvojho prirodzeného stavu mladistvosti, pokoja, liečenia a živej energie."
-                : "Jedes der folgenden Programme ist als sanfter, aber hochwirksamer Schlüssel konzipiert – es hilft deinem System, jahrelang getragene Lasten abzulegen, den piezoelektrischen Strom im Gewebe zu aktivieren und dich in deinen natürlichen Zustand von Jugendlichkeit, Ruhe, Heilung und lebendiger Energie zurückzubringen."}
+                ? "Všetko v našom tele je prepojené živou, hydratovanou fasciálnou sieťou a tekutinami, ktoré prenášajú spomienky, napätie aj svetlo. Keď tvoje telo a fascie pocítia skutočné bezpečie, aktivuje sa parasympatikus, fasciálna tekutina sa opäť voľne rozprúdi a nahromadené kŕče z tváre aj mysle sa prirodzene rozplynú. Každý z nasledujúcich programov je navrhnutý ako jemný, no nesmierne účinný kľúč – pomáha tvojmu systému odložiť roky nosenú záťaž, aktivovať piezoelektrický prúd v tkanivách a navrátiť ťa do tvojho prirodzeného stavu mladistvosti, pokoja, liečenia a živej energie."
+                : "Alles in unserem Körper ist durch ein lebendiges, hydratisiertes Fasziennetzwerk und Flüssigkeiten verbunden, die Erinnerungen, Spannungen und Licht übertragen. Wenn dein Körper und deine Faszien echte Sicherheit spüren, aktiviert sich der Parasympathikus, die Faszienflüssigkeit beginnt wieder frei zu fließen und angestaute Spannungen im Gesicht sowie im Geist lösen sich ganz von selbst. Jedes der folgenden Programme ist als sanfter, aber hochwirksamer Schlüssel konzipiert – es hilft deinem System, jahrelang getragene Lasten abzulegen, den piezoelektrischen Strom im Gewebe zu aktivieren und dich in deinen natürlichen Zustand von Jugendlichkeit, Ruhe, Heilung und lebendiger Energie zurückzubringen."}
             </p>
           </div>
 
